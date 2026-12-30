@@ -64,3 +64,10 @@ gross_salary = salary + hra + da
 print("Employee Name:", name)
 print("Gross Salary =", gross_salary)
 
+celsius = float(input("Enter temperature in Celsius:"))
+
+fahrenheit = (celsius * 9/5) + 32
+
+print("Temperature in Fahreheit =", fahrenheit)
+
+
