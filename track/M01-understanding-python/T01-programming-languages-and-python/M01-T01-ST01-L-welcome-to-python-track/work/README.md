@@ -67,6 +67,3 @@ python helps us communicate with computers easily by providing simple,readable s
 A programming language acts as a bridge between:A programming langauge acts as a bridge berween humans and computers
 python allows a developer to:python allows a developer to programs,develop applictions,automate tasks,automate tasks,and solve problems easily
 A computer follows:A computer follows the instructions given by the programmer step by step
-
-
-

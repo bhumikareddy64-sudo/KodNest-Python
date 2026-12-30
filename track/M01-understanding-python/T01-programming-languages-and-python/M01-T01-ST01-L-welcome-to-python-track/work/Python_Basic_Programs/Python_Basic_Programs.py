@@ -4,3 +4,36 @@ b = int(input("Enetr second number:"))
 c = int(input("Enter third number"))
 average = (a+b+c)/3
 print("Average =", average)
+
+name = input("Enter student name:")
+
+m1 = int(input("Enter first subject marks:"))
+m2 = int(input("Enter second subject marks:"))
+m3 = int(input("Enter third subject marks:"))
+
+total = m1+m2+m3
+
+print("Subject Name:", name)
+print("Total Marks:", total)
+
+
+name = input ("Enter student name:")
+
+m1 = int(input("Enter first subject marks:"))
+m2 = int(input("Enter second subject marks:"))
+m3 = int(input("Enter third subject marks"))
+m4 = int(input("Enter fourth subject marks"))
+m5 = int(input("Enter fifth subject marks"))
+
+average = (m1+m2+m3+m4+m5)/5
+
+print("Student Name:", name)
+print("Average =", average)
+
+radius = float(input("Enter radius of circle:"))
+
+area = 3.4 * radius * radius
+circumference = 2* 3.14 * radius
+
+print("Area =", area)
+print("Circumference =", circumference)
