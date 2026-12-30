@@ -70,4 +70,12 @@ fahrenheit = (celsius * 9/5) + 32
 
 print("Temperature in Fahreheit =", fahrenheit)
 
+minutes = int(input("Enter time in minutes:"))
+
+hours = minute // 60
+remaining_minutes = minutes % 60
+
+print("Hours =", hours)
+print("Remaining Minutes =", remaining_minutes)
+
 
