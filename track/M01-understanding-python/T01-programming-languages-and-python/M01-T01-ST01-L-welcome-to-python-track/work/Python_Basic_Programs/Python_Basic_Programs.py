@@ -78,4 +78,12 @@ remaining_minutes = minutes % 60
 print("Hours =", hours)
 print("Remaining Minutes =", remaining_minutes)
 
+num = int(input("Enter a number:"))
+
+square = num * num
+cube = num * num * num
+
+print("Square =", square)
+print("Cube =", cube)
+
 
