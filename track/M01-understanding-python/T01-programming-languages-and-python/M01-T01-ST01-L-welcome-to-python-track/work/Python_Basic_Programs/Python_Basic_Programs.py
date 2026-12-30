@@ -45,3 +45,10 @@ perimeter = 4 * side
 
 print("Area =", area)
 print("Perimeter =", perimeter)
+
+price = float(input("Enter product price:"))
+quantity = int(input("Enter product quantity"))
+
+total_bill = price * quantity
+
+print("Total Bill =", total_bill)
