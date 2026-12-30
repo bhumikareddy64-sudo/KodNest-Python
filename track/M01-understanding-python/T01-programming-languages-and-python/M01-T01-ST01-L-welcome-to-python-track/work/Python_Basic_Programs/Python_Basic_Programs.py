@@ -37,3 +37,11 @@ circumference = 2* 3.14 * radius
 
 print("Area =", area)
 print("Circumference =", circumference)
+
+side = float(input("Enter side of square:"))
+
+area = side * side
+perimeter = 4 * side
+
+print("Area =", area)
+print("Perimeter =", perimeter)
