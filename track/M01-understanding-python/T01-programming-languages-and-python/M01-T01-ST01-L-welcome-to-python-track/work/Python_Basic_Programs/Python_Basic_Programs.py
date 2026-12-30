@@ -52,3 +52,15 @@ quantity = int(input("Enter product quantity"))
 total_bill = price * quantity
 
 print("Total Bill =", total_bill)
+
+name = input("Enter employee name:")
+salary = float(input("Enter basic salary:"))
+
+hra = salary * 0.20
+da = salary * 0.10
+
+gross_salary = salary + hra + da
+
+print("Employee Name:", name)
+print("Gross Salary =", gross_salary)
+
